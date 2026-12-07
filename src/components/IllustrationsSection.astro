@@ -16,11 +16,22 @@ import illustrationsShindig12 from '../assets/illustrations-shindig-12.png';
 import illustrationsMitch13 from '../assets/illustrations-mitch-13.png';
 import illustrationsCalendar14 from '../assets/illustrations-calendar-14.png';
 import illustrationsForest15 from '../assets/illustrations-forest-15.png';
+
+import illustrationslonghorse from '../assets/longhorse.png';
+import illustrationssquirreldog from '../assets/squirreldog.png';
+import illustrationsbunfish from '../assets/bunfish.png';
+import illustrationscatdjsticker from '../assets/catdjsticker.png';
 ---
 
 <section id="illustrations" class="page-section section-illustrations">
 	<h2>ILLUSTRATIONS</h2>
 	<div class="section-gallery">
+        <div class="gallery-row">
+			<Image class="sticker" src={illustrationslonghorse} alt="" />
+			<Image class="sticker" src={illustrationssquirreldog} alt="" />
+			<Image class="sticker" src={illustrationsbunfish} alt="" />
+            <Image class="sticker" src={illustrationscatdjsticker} alt="" />
+		</div>
 		<div class="gallery-row">
 			<Image src={illustrationsOtoboke1} alt="" />
 			<Image src={illustrationsOtoboke2} alt="" />
@@ -55,5 +66,11 @@ import illustrationsForest15 from '../assets/illustrations-forest-15.png';
 		padding-left: clamp(1rem, 5vw, 80px);
 		padding-right: clamp(1rem, 5vw, 80px);
 	}
+
+    .sticker {
+        width: 250px;
+        height: auto; 
+        background: white;        
+    }
 
 </style>
